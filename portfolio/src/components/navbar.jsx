@@ -35,7 +35,7 @@ const navbar = ({ theme, setTheme }) => {
             className='sticky top-0 z-50 dark:bg-[#141414]/80 bg-white/70 backdrop-blur-md flex w-full justify-between items-center h-16 px-4 sm:px-6'>
             <img src={Images.uzumaki_logo} alt="Uzumaki logo" className='h-12 w-auto' />
 
-            <div className={`flex items-center gap-7 text-lg max-sm:fixed max-sm:inset-y-0 max-sm:right-0 max-sm:z-50 max-sm:w-64 max-sm:flex-col  max-sm:gap-0 max-sm:bg-[#141414] max-sm:px-6 max-sm:pt-20 max-sm:text-white max-sm:shadow-xl max-sm:transition-transform max-sm:duration-300 max-sm:h-screen ${openSidebar ? 'max-sm:translate-x-0' : 'max-sm:translate-x-full'}`}
+            <div className={`flex items-center gap-7 text-lg max-sm:fixed max-sm:inset-y-0 max-sm:right-0 max-sm:z-50 max-sm:w-64 max-sm:flex-col max-sm:gap-0 max-sm:bg-[#141414] max-sm:px-6 max-sm:pt-20 max-sm:text-white max-sm:shadow-xl max-sm:transition-transform max-sm:duration-300 max-sm:h-screen ${openSidebar ? 'max-sm:visible max-sm:translate-x-0' : 'max-sm:invisible max-sm:translate-x-full'}`}
             >
                 <img src={Images.close_icon} className='sm:hidden max-sm:absolute max-sm:top-4 max-sm:right-4 h-8 w-8 cursor-pointer' onClick={()=>{
                     setOpenSidebar(false)

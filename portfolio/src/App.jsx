@@ -10,7 +10,7 @@ import Footer from './components/footer';
 const App = () => {
   const [theme,setTheme] = useState(localStorage.getItem('theme') ? localStorage.getItem('theme') : 'light');
   return (
-    <div className='dark:text-white'>
+    <div className='dark:text-white overflow-x-clip'>
       <Navbar theme={theme} setTheme={setTheme} />
       <Hero/>
       <Skills />
