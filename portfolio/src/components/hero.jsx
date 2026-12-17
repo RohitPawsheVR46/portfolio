@@ -3,7 +3,7 @@ import Images from '../assets/assets'
 
 const Hero = () => {
     return (
-        <div id='home' className='dark:bg-black bg-white text-white md:min-h-[90vh] flex flex-col-reverse md:flex-row justify-center md:justify-between px-8 md:px-20 lg:px-32 items-center gap-8 md:gap-10 py-6 md:py-10'>
+        <div id='home' className='dark:bg-[#141414] bg-gray-50 text-white md:min-h-[90vh] flex flex-col-reverse md:flex-row justify-center md:justify-between px-8 md:px-20 lg:px-32 items-center gap-8 md:gap-10 py-6 md:py-10'>
 
             <div className="flex flex-col items-start gap-5">
 
@@ -43,6 +43,8 @@ const Hero = () => {
 }
 
 export default Hero
+
+
 
 
 
