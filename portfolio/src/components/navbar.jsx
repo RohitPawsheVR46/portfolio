@@ -42,8 +42,8 @@ const navbar = ({ theme, setTheme }) => {
                 }} alt="" />
                 <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#home">Home</a>
                 <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#skills" onClick={() => setOpenSidebar(false)}>Skills</a>
-                <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="/">Projects</a>
-                <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="/">About me</a>
+                <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#projects" onClick={() => setOpenSidebar(false)}>Projects</a>
+                <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#about" onClick={() => setOpenSidebar(false)}>About me</a>
                 <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="/">Contact me</a>
 
 
