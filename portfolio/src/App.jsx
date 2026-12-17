@@ -5,6 +5,7 @@ import Skills from './components/skills';
 import Projects from './components/projects';
 import About from './components/about';
 import Contact from './components/contact';
+import Footer from './components/footer';
 
 const App = () => {
   const [theme,setTheme] = useState(localStorage.getItem('theme') ? localStorage.getItem('theme') : 'light');
@@ -16,6 +17,7 @@ const App = () => {
       <Projects />
       <About />
       <Contact />
+      <Footer />
     </div>
   )
 }

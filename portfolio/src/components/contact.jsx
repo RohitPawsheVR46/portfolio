@@ -75,7 +75,7 @@ const Contact = () => {
                             {status.type === 'loading' ? 'Sending…' : 'Send message'} <span aria-hidden="true">↗</span>
                         </button>
                         <p role={status.type === 'error' ? 'alert' : 'status'} aria-live="polite" className={`mt-3 text-sm ${status.type === 'success' ? 'text-green-700 dark:text-green-400' : status.type === 'error' ? 'text-red-600 dark:text-red-400' : 'text-gray-500 dark:text-gray-400'}`}>
-                            {status.message || 'Your message will be sent securely through Web3Forms.'}
+                            {status.message || ''}
                         </p>
                     </form>
                 </div>
