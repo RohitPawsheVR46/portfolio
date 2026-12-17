@@ -44,7 +44,7 @@ const navbar = ({ theme, setTheme }) => {
                 <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#skills" onClick={() => setOpenSidebar(false)}>Skills</a>
                 <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#projects" onClick={() => setOpenSidebar(false)}>Projects</a>
                 <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#about" onClick={() => setOpenSidebar(false)}>About me</a>
-                <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="/">Contact me</a>
+                <a className='max-sm:w-full max-sm:border-b max-sm:border-white/15 max-sm:py-4 transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6A00]' href="#contact" onClick={() => setOpenSidebar(false)}>Contact me</a>
 
 
             </div>
@@ -53,7 +53,7 @@ const navbar = ({ theme, setTheme }) => {
                 <img src={theme === 'dark' ? Images.menu_icon_dark : Images.menu_icon} className='h-8 w-8 cursor-pointer sm:hidden' onClick={() => {
                     setOpenSidebar(true)
                 }} alt="" />
-                <button className='bg-gradient-to-r from-[#FF6A00] to-[#FFD000] text-black font-semibold p-2 rounded-2xl px-5 transition-transform hover:scale-95 max-sm:hidden' >Lets talk</button>
+                <a href="#contact" className='bg-gradient-to-r from-[#FF6A00] to-[#FFD000] text-black font-semibold p-2 rounded-2xl px-5 transition-transform hover:scale-95 max-sm:hidden'>Lets talk</a>
             </div>
 
         </div>

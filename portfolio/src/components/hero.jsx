@@ -32,7 +32,7 @@ const Hero = () => {
 
             <div>
                 <img
-                    src={Images.hero1}
+                    src={Images.hero3}
                     className='aspect-square h-[70vw] w-[70vw] max-h-[50vh] max-w-[50vh] shrink-0 rounded-full object-cover object-center border-4 border-[#FF6A00]/30 shadow-2xl'
                     alt="Rohit"
                 />

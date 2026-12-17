@@ -15,6 +15,7 @@ import sun_icon from './sun_icon.svg'
 import moon_icon from './moon_icon.svg'
 import hero1 from './porfolio_hero1.jpeg'
 import hero2 from './portfolio_hero2.jpeg'
+import hero3 from './port-hero.jpeg'
 
  
 
@@ -36,6 +37,7 @@ const assets = {
   moon_icon,
   hero1,
   hero2,
+  hero3,
 }
 
 export default assets

@@ -4,6 +4,7 @@ import Hero from './components/hero';
 import Skills from './components/skills';
 import Projects from './components/projects';
 import About from './components/about';
+import Contact from './components/contact';
 
 const App = () => {
   const [theme,setTheme] = useState(localStorage.getItem('theme') ? localStorage.getItem('theme') : 'light');
@@ -14,6 +15,7 @@ const App = () => {
       <Skills />
       <Projects />
       <About />
+      <Contact />
     </div>
   )
 }
