@@ -13,7 +13,8 @@ import uzumaki_logo from './uzumaki_logo.png'
 import menu_icon_dark from './menu_icon_dark.svg'
 import sun_icon from './sun_icon.svg'
 import moon_icon from './moon_icon.svg'
-
+import hero1 from './porfolio_hero1.jpeg'
+import hero2 from './portfolio_hero2.jpeg'
 
  
 
@@ -32,7 +33,9 @@ const assets = {
   uzumaki_logo,
   menu_icon_dark,
   sun_icon,
-  moon_icon
+  moon_icon,
+  hero1,
+  hero2,
 }
 
 export default assets
