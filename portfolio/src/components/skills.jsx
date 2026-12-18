@@ -3,6 +3,7 @@ import React from 'react'
 const skills = [
     { name: 'HTML', icon: 'html5/html5-original.svg' },
     { name: 'CSS', icon: 'css3/css3-original.svg' },
+    { name: 'Tailwind CSS', icon: 'tailwindcss/tailwindcss-original.svg' },
     { name: 'JavaScript', icon: 'javascript/javascript-original.svg' },
     { name: 'React', icon: 'react/react-original.svg' },
     { name: 'C', icon: 'c/c-original.svg' },
